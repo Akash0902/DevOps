@@ -8,6 +8,7 @@ Run:
 Open http://127.0.0.1:8000
 """
 import json
+import numpy
 import os
 import sqlite3
 from pathlib import Path
